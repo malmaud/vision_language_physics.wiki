@@ -22,3 +22,17 @@
 # Literature analysis
 
 * Go through relevant cog physics paper and comment on the representation they use
+
+# Visiting committee
+
+Coming in two weeks
+
+* Four action couplets for example
+* ~2min talk
+
+# Dates towards NIPS
+
+* [todo] fill this in
+* 2 weeks - visiting committee
+* 7 weeks - NIPS
+
