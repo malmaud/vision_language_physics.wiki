@@ -2,7 +2,7 @@
 
 
 ## Setup
-* Run an interactive [[docker container|docker]] based on the image `vatic`
+* Run an interactive [[docker container|docker]] based on the image `vatic`. The `vatic` service runs on port 1000 in the container, so forward to that port from the host. 
 * Start the apache server - `apache2ctl graceful`
 * Start the MySQL server - `mysqld`
 
