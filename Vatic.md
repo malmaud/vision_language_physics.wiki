@@ -2,7 +2,7 @@
 
 
 ## Setup
-* Run an interactive docker container based on the image `vatic`
+* Run an interactive [[docker container|docker]] based on the image `vatic`
 * Start the apache server - `apache2ctl graceful`
 * Start the MySQL server - `mysqld`
 
