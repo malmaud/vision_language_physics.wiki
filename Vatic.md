@@ -2,9 +2,9 @@
 
 
 ## Setup
-* Run an interactive [[docker container|docker]] based on the image `vatic`. The `vatic` service runs on port 1000 in the container, so forward to that port from the host. 
-* Start the apache server - `apache2ctl graceful`
-* Start the MySQL server - `mysqld`
+* Load the base Vatic [[Docker image dump|docker]] into your docker environment
+* Build the final Vatic image from [its Dockerfile](https://github.com/malmaud/vision_language_physics/blob/master/Docker/vatic/Dockerfile)
+* Run it with `docker -P -it [name of image you built above]`
 
 ## Annotating a video in offline mode
 *Note*: Run these commands from `/vatic`
