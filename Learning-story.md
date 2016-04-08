@@ -1,0 +1,1 @@
+* First step  - BW learning for HMM parameters
