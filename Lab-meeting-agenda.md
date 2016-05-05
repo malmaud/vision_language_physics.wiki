@@ -1,9 +1,34 @@
-* Corpus of kinect videos shot from different viewpoints
-* Detect verbs from across the viewpoints
-* Hopefully train on one viewpoint and test on the others
-* Maybe pose detection - but if not ML pose detection system, kinect-based pose detection
-* A dozen or so verbs, write-up of their definitions and how to extend them, some speculation on applying to social situations
-* A few other relationships and colors
-* Meeting with Tobi to discuss causality-verbs (preferably not Wednesday, preferably earlier)
-* Pick a paper deadline: AAAI Sep 10, EMNLP June 3, TACO, IJCAI Feb 19, 
+## planning:
+
+- send draft slides to andrei by friday
+- send polished slide to johs
+
+## framing:
+
+- here are a bunch of things that humans do that are basic and fundamental
+- no computational model or implementation of how they do them
+- make computer vision look a little more plausible and make more human
+- maybe show examples of neural captioning failing
+
+## results:
+
+- view invariance - infer parameters from one view, show how they work in a different view
+- ‘manner' invariance - 3d velocities are not enough
+- sentence tracker results
+- visualization showing 3d scene reconstruction
+
+## future results:
+
+- AAAI deadline
+- EMNLP deadline?
+- applying to sports data
+- inferring 3d/pose detection
+- handling intent verbs
+    - why are tobi’s representations particularly good? small number of easy-to-perform manipulations
+    - and since sentence tracker already selects out objects that are relevant
+    - too hard to do with every object in scene
+- learning causative verbs
+    - after basics physics model is out, add causative verbs for every verb
+- social learning
+    - planning with MDPs - just inference with lattice. natural synergy.
 
