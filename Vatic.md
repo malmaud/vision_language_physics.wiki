@@ -10,8 +10,8 @@
 *Note*: Run these commands from `/vatic`
 
 * Run the above setup instructions
-* `turkic extract myvideo.mp4 myvideoframes --offline` - Splits a video into frames, must create folder `myvideoframes` (using whatever name you want) 
-* `turkic load (videoid) myvideoframes hand redball` - Creates a new annotation task with id `videoid` that has two objects to be labeled, `hand` and `redball`
+* `turkic extract myvideo.mp4 myvideoframes` - Splits a video into frames, must create folder `myvideoframes` (using whatever name you want) 
+* `turkic load (videoid) myvideoframes hand redball --offline` - Creates a new annotation task with id `videoid` that has two objects to be labeled, `hand` and `redball`
 * `turkic publish --offline` - Returns a URL to visit to perform the annotation
 * `turkic dump (videoid) -o output.txt` - Dumps the annotation information to a file 
 * `turkic delete (videoid)` to remove `videoid` from the task once annotation is complete
