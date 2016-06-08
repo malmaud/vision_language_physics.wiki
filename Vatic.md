@@ -4,7 +4,7 @@
 ## Setup
 * Load the base Vatic [[Docker image dump|docker]] into your docker environment
 * Build the final Vatic image from [its Dockerfile](https://github.com/malmaud/vision_language_physics/blob/master/Docker/vatic/Dockerfile)
-* Run it with `docker -P -it [name of image you built above]`
+* Run it with `docker -p 1000:1000 -it [name of image you built above]`
 
 ## Annotating a video in offline mode
 *Note*: Run these commands from `/vatic`
