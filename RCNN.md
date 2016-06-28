@@ -11,4 +11,4 @@ Assume `mydir` is a folder on the host machine holding frame stills with a `jpg`
 
 `nvidia-docker run -v mydir:/frames rcnn`
 
-and all frames will be processed.
+and all frames will be processed. A file called `rcnn.csv` will be created in `mydir` with the bounding boxes for each object.
