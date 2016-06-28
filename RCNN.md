@@ -9,6 +9,6 @@ To use from the docker image:
 
 Assume `mydir` is a folder on the host machine holding frame stills with a `jpg` extension, where each filename ends with a number indicating its frame id (eg, "output003.jpg"). Run
 
-`docker run -v mydir:/frames rcnn`
+`nvidia-docker run -v mydir:/frames rcnn`
 
 and all frames will be processed.
